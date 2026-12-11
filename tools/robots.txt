@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ajirich.github.io/awesome-2026-ai-automation-and-creator-vault/tools/sitemap.xml

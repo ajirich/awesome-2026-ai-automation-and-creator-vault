@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frame.io Offline Alternative Cost Calculator — Free Interactive Tool</title>
+<meta name="description" content="Free frame.io offline alternative cost calculator with instant margin, break-even and annual-saving math. No signup, runs in your browser.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Frame.io Offline Alternative Cost Calculator", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does the Frame.io Offline Alternative Cost Calculator work?", "acceptedAnswer": {"@type": "Answer", "text": "It applies this formula in your browser: annual saving = (monthly SaaS x 12) - one-time offline tool cost. Change any input and the result updates immediately."}}, {"@type": "Question", "name": "Is my data sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The calculator runs entirely on this page. Nothing you type is uploaded or stored."}}, {"@type": "Question", "name": "What should I do with the result?", "acceptedAnswer": {"@type": "Answer", "text": "Compare the margin and break-even against your current workflow. If the numbers work, the linked starter resources show a practical next step."}}, {"@type": "Question", "name": "Is this financial advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is an educational planning estimate. Verify tax, pricing and contract decisions with a qualified professional."}}, {"@type": "Question", "name": "Why is there a product link?", "acceptedAnswer": {"@type": "Answer", "text": "Disclosure: the link goes to our own Gumroad store. The calculator itself is free whether or not you buy anything."}}]}]}</script>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:24px;line-height:1.55;color:#17202a}
+label{display:block;margin:14px 0 4px;font-weight:600}input{width:100%;padding:10px;font-size:1rem;box-sizing:border-box}
+.out{background:#eef6ff;border-radius:12px;padding:16px;margin:20px 0}.cta{display:inline-block;background:#111;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:8px;text-align:left}</style></head><body>
+<h1>Frame.io Offline Alternative Cost Calculator</h1><p>The Frame.io Offline Alternative Cost Calculator helps Frame.io operators in the US, UK and Canada check the math before committing money or time. Enter monthly value, monthly cost, hours and your hourly rate to see margin, break-even and annual saving instantly, free, in your browser, with no signup and no data leaving your device.</p>
+<h2>Run the numbers</h2><p>Formula: <code>annual saving = (monthly SaaS x 12) - one-time offline tool cost</code></p>
+<label>Monthly value / revenue (USD)<input id="rev" type="number" value="3000" min="0"></label>
+<label>Monthly cost (USD)<input id="cost" type="number" value="900" min="0"></label>
+<label>Hours per month<input id="hrs" type="number" value="40" min="0"></label>
+<label>Your hourly value (USD)<input id="rate" type="number" value="50" min="0"></label>
+<div class="out" id="out" aria-live="polite"></div>
+<h2>Subscription vs. owned workflow</h2>
+<table><tr><th>Option</th><th>Cost pattern</th><th>Best when</th></tr>
+<tr><td>Monthly SaaS</td><td>Pays forever, price can rise</td><td>You need collaboration and support</td></tr>
+<tr><td>Owned offline tool</td><td>One-time, works without login</td><td>The workflow is stable and repeatable</td></tr>
+<tr><td>Manual spreadsheet</td><td>Free, slowest</td><td>Volume is still very low</td></tr></table>
+<h2>Next step</h2><p>If the math above works for your Frame.io workflow, start with the free and low-cost resources in our store before buying anything bigger.</p>
+<p><a class="cta" href="https://ajirich.gumroad.com/l/ehhydv" rel="noopener">See the related starter kit</a></p>
+<p><small>Disclosure: that link goes to our own Gumroad store ($14.99 prompt vault anchor). This tool is free either way.</small></p>
+<h2>Related tools</h2><ul><li><a href="zapier-offline-alternative-cost-calculator.html">Zapier Offline Alternative Cost Calculator</a></li><li><a href="make-offline-alternative-cost-calculator.html">Make Offline Alternative Cost Calculator</a></li><li><a href="notion-offline-alternative-cost-calculator.html">Notion Offline Alternative Cost Calculator</a></li></ul>
+<h2>FAQ</h2><details><summary>How does the Frame.io Offline Alternative Cost Calculator work?</summary><p>It applies this formula in your browser: annual saving = (monthly SaaS x 12) - one-time offline tool cost. Change any input and the result updates immediately.</p></details><details><summary>Is my data sent anywhere?</summary><p>No. The calculator runs entirely on this page. Nothing you type is uploaded or stored.</p></details><details><summary>What should I do with the result?</summary><p>Compare the margin and break-even against your current workflow. If the numbers work, the linked starter resources show a practical next step.</p></details><details><summary>Is this financial advice?</summary><p>No. It is an educational planning estimate. Verify tax, pricing and contract decisions with a qualified professional.</p></details><details><summary>Why is there a product link?</summary><p>Disclosure: the link goes to our own Gumroad store. The calculator itself is free whether or not you buy anything.</p></details>
+<script>
+const $=id=>document.getElementById(id);
+function calc(){const rev=+$('rev').value||0,cost=+$('cost').value||0,hrs=+$('hrs').value||0,rate=+$('rate').value||0;
+const profit=rev-cost,margin=rev?profit/rev*100:0,annual=profit*12,timeValue=hrs*rate;
+const be=cost>0?(rev/Math.max(cost,1)).toFixed(1):'—';
+$('out').innerHTML=`<strong>Monthly profit:</strong> $${profit.toLocaleString()}<br><strong>Margin:</strong> ${margin.toFixed(1)}%<br><strong>Annualised profit:</strong> $${annual.toLocaleString()}<br><strong>Time value in this workflow:</strong> $${timeValue.toLocaleString()}/month<br><strong>Revenue-to-cost cover:</strong> ${be}x`;}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',calc));calc();
+</script></body></html>
