@@ -1,0 +1,30 @@
+name: Batch9 deploy
+on:
+  push:
+    paths:
+      - micro-tools-hub-batch9.zip
+permissions:
+  contents: write
+  pages: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -f tools/googlee6d2a40da4bdcd12.html
+          unzip -o micro-tools-hub-batch9.zip
+          test -f tools/googlee6d2a40da4bdcd12.html
+          test -f tools/course-creator-margin-calculator.html
+          count=$(grep -o '<loc>' tools/sitemap.xml | wc -l | tr -d ' ')
+          echo "sitemap loc count: $count"
+          test "$count" = "136"
+          rm micro-tools-hub-batch9.zip .github/workflows/batch9-deploy.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Batch9: 130 calculators + 5 pillar, sitemap 136 (2026-12-19)"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || true
