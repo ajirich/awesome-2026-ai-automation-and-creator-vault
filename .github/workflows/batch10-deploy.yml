@@ -1,0 +1,40 @@
+name: Batch 10 micro-tools deploy
+on:
+  push:
+    paths:
+      - 'micro-tools-hub-batch10.zip'
+permissions:
+  contents: write
+jobs:
+  extract-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract batch zip and commit
+        run: |
+          set -euo pipefail
+          test -f micro-tools-hub-batch10.zip
+          test -f tools/googlee6d2a40da4bdcd12.html
+          rm -rf /tmp/b10 && mkdir -p /tmp/b10
+          unzip -q micro-tools-hub-batch10.zip -d /tmp/b10
+          test -f /tmp/b10/index.html
+          test -f /tmp/b10/26a861ada76dfb4993e1545899e7f3b1.txt
+          test -f /tmp/b10/tools/index.html
+          test -f /tmp/b10/tools/creator-os.html
+          test -f /tmp/b10/tools/free-affiliate-hook-bank.html
+          test -f /tmp/b10/tools/freelance-motion-designer-margin-calculator.html
+          test -f /tmp/b10/tools/sitemap.xml
+          count=$(grep -c '<loc>' /tmp/b10/tools/sitemap.xml || true)
+          echo "sitemap URL count: $count"
+          test "$count" = "151"
+          cp -a /tmp/b10/index.html ./index.html
+          cp -a /tmp/b10/26a861ada76dfb4993e1545899e7f3b1.txt ./26a861ada76dfb4993e1545899e7f3b1.txt
+          cp -a /tmp/b10/tools/. tools/
+          test -f tools/googlee6d2a40da4bdcd12.html
+          rm -f micro-tools-hub-batch10.zip .github/workflows/batch10-deploy.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Batch 10: 13 calculators + Creator OS + Hook Bank microsites (143 calculators, sitemap 151)"
+          git push
