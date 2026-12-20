@@ -17,7 +17,7 @@ details{background:#141b36;border:1px solid #26305e;border-radius:14px;padding:1
 <p class="k">For affiliate creators & small content teams</p>
 <h1>Your hooks are in Notes. Your links are in a spreadsheet. Your commissions are… somewhere.</h1>
 <p class="sub">Creator OS puts the whole loop in one Notion system: <b>plan the content, reuse the hook that worked, track the link, log the commission, review the week.</b> Six connected databases in one <b>one-click Notion template</b> — duplicate it into your workspace, replace the EXAMPLE rows, and run the week from one dashboard.</p>
-<a class="cta" href="https://ajirich.gumroad.com/l/creator-os-notion-template?utm_source=hub&utm_medium=salespage&utm_campaign=microsite_creator-os-notion-template">Get Creator OS — $24.99</a>
+<a class="cta" data-cta="store" data-cta-page="creator-os" data-cta-placement="microsite_cta" data-cta-campaign="microsite_creator-os-notion-template" data-cta-source="hub" data-cta-product="creator-os-notion-template" href="https://ajirich.gumroad.com/l/creator-os-notion-template?utm_source=hub&utm_medium=salespage&utm_campaign=microsite_creator-os-notion-template">Get Creator OS — $24.99</a>
 <p class="note">30-day money-back guarantee · Instant download · Disclosure: this is my own product.</p>
 
 <h2>Try the shape of it first</h2>
@@ -52,4 +52,5 @@ const tabs=document.getElementById('tabs'),demo=document.getElementById('demo');
 function show(k){[...tabs.children].forEach(b=>b.classList.toggle('on',b.textContent===k));
 const r=D[k];demo.innerHTML='<table><tr>'+r[0].map(h=>'<th>'+h+'</th>').join('')+'</tr>'+r.slice(1).map(x=>'<tr>'+x.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table>';}
 Object.keys(D).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>show(k);tabs.appendChild(b)});show("Content Pipeline");
-</script></body></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1b51fdd943a0425da46761a4848832c4"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
