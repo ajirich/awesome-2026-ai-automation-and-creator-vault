@@ -53,4 +53,12 @@ function show(k){[...tabs.children].forEach(b=>b.classList.toggle('on',b.textCon
 const r=D[k];demo.innerHTML='<table><tr>'+r[0].map(h=>'<th>'+h+'</th>').join('')+'</tr>'+r.slice(1).map(x=>'<tr>'+x.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</table>';}
 Object.keys(D).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>show(k);tabs.appendChild(b)});show("Content Pipeline");
 </script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1b51fdd943a0425da46761a4848832c4"}'></script><!-- End Cloudflare Web Analytics -->
-</body></html>
+<script>
+(function(){window.__CTA_BEACON_URL="https://cta-beacon.ajirich07.workers.dev/cta";
+document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[data-cta]'):null;if(!a)return;
+var ev={event:'store_cta_click',page:a.getAttribute('data-cta-page'),placement:a.getAttribute('data-cta-placement'),
+campaign:a.getAttribute('data-cta-campaign'),source:a.getAttribute('data-cta-source'),product:a.getAttribute('data-cta-product'),
+ts:new Date().toISOString()};
+if(navigator.sendBeacon&&window.__CTA_BEACON_URL){try{navigator.sendBeacon(window.__CTA_BEACON_URL,JSON.stringify(ev));}catch(err){}}
+},true);})();
+</script></body></html>
