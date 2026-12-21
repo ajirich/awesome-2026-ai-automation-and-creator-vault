@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-Agent AI Pipeline Framework — Python, Human Approval Gate</title>
+<meta name="description" content="A Python multi-agent pipeline (research, write, QA) with browser-use integration points and OpenAI-compatible config. Dry-run by default, human approval before anything goes live. Pro $59, Agency White-Label $97.">
+<link rel="canonical" href="https://ajirich.github.io/awesome-2026-ai-automation-and-creator-vault/tools/autonomous-ai-agent-framework.html">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0f1115;color:#f2f3f5;line-height:1.7;font-size:18px}
+main{max-width:760px;margin:0 auto;padding:32px 20px 56px}
+h1{font-size:2.1rem;line-height:1.2} h2{font-size:1.35rem;margin-top:2em}
+@media(max-width:600px){h1{font-size:1.9rem}}
+.card{background:#191d24;border:1px solid #2a2f3a;border-radius:14px;padding:20px;margin:20px 0}
+.cta{display:block;text-align:center;background:#f5c518;color:#111;font-weight:700;padding:18px;border-radius:12px;text-decoration:none;font-size:1.15rem}
+.small{font-size:1rem;color:#a8adb8} input{width:100%;padding:12px;font-size:1.05rem;border-radius:10px;border:1px solid #2a2f3a;background:#0f1115;color:#f2f3f5;box-sizing:border-box}
+label{display:block;margin:14px 0 6px} .out{font-size:1.4rem;font-weight:700}
+</style></head><body><main>
+<p class="small">Product guide · Python-comfortable operators who want a human gate</p>
+<h1>Research → write → QA. You approve.</h1>
+<p>The <strong>Multi-Agent AI Pipeline Framework</strong> drafts content through research, writing, and QA stages in Python — and stops for your approval before anything goes live. Browser-use integration points and OpenAI-compatible provider configuration are included.</p>
+
+<div class="card">
+<h2>Run your own review-time math</h2>
+<label for="drafts">Drafts per week</label><input id="drafts" type="number" min="0" value="5">
+<label for="review">Your review minutes per draft</label><input id="review" type="number" min="0" value="15">
+<p class="out" id="out"></p>
+<p class="small">Your inputs only — the defaults are sample numbers. The human gate is the point: budget real review time instead of pretending the pipeline is hands-off.</p>
+</div>
+
+<h2>What's inside</h2>
+<ul>
+<li>Python pipeline (research, write, QA agents)</li>
+<li>Browser-use integration points</li>
+<li>OpenAI-compatible provider configuration</li>
+<li>Dry-run mode and human approval gate</li>
+<li>Setup and configuration docs</li>
+</ul>
+<p>Instant digital download (ZIP), also in your Gumroad library. You will need Python, your own LLM API key, and basic command-line comfort. API and tool costs are yours and are not included.</p>
+
+<h2>Honest automation note</h2>
+<p>This is <strong>not</strong> a fully autonomous poster. Dry-run is the default, outputs need human review, and you bring your own API keys and accounts. If you want hands-off posting, this is not that. It is standalone — not included in the bundles.</p>
+<p><strong>Pro — $59</strong>: full framework for your own business and internal client delivery, no white-label resale. <strong>Agency White-Label — $97</strong>: everything in Pro plus white-label rights to deploy and brand it for clients; do not resell the source code as a standalone product. Both tiers carry a 14-day money-back guarantee.</p>
+
+<p><a class="cta" href="https://ajirich.gumroad.com/l/autonomous-ai-agent-framework?utm_source=hub&amp;utm_medium=salespage&amp;utm_campaign=microsite_autonomous-ai-agent-framework" data-cta="store" data-cta-page="autonomous-ai-agent-framework" data-cta-placement="microsite_cta" data-cta-campaign="microsite_autonomous-ai-agent-framework" data-cta-source="hub" data-cta-product="autonomous-ai-agent-framework">Get the Multi-Agent Pipeline Framework (from $59)</a></p>
+<p class="small">Disclosure: this is our own product, sold and delivered through Gumroad. No income promises and no fake proof on this page.</p>
+</main>
+<script>
+const d=document.getElementById('drafts'),r=document.getElementById('review'),o=document.getElementById('out');
+function calc(){const n=parseFloat(d.value)||0,mins=parseFloat(r.value)||0;
+o.textContent=n+' drafts × '+mins+' min review = '+(n*mins/60).toFixed(1)+' review hours per week';}
+[d,r].forEach(x=>x.addEventListener('input',calc));calc();
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1b51fdd943a0425da46761a4848832c4"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+(function(){window.__CTA_BEACON_URL="https://cta-beacon.ajirich07.workers.dev/cta";
+document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[data-cta]'):null;if(!a)return;
+var ev={event:'store_cta_click',page:a.getAttribute('data-cta-page'),placement:a.getAttribute('data-cta-placement'),
+campaign:a.getAttribute('data-cta-campaign'),source:a.getAttribute('data-cta-source'),product:a.getAttribute('data-cta-product'),
+ts:new Date().toISOString()};
+if(navigator.sendBeacon&&window.__CTA_BEACON_URL){try{navigator.sendBeacon(window.__CTA_BEACON_URL,JSON.stringify(ev));}catch(err){}}
+},true);})();
+</script></body></html>
