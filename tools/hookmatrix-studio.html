@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HookMatrix Studio — Scroll-Stopping Hook Generator for Creators ($19+)</title>
+<meta name="description" content="Offline tool that turns one product into a scored 12-angle matrix of hooks, creative briefs and CTAs. ZIP v1.0, CSV/JSON export, $19+ one-time, 30-day money-back guarantee.">
+<link rel="canonical" href="https://ajirich.github.io/awesome-2026-ai-automation-and-creator-vault/tools/hookmatrix-studio.html">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0f1115;color:#f2f3f5;line-height:1.7;font-size:18px}
+main{max-width:760px;margin:0 auto;padding:32px 20px 56px}
+h1{font-size:2.1rem;line-height:1.2} h2{font-size:1.35rem;margin-top:2em}
+@media(max-width:600px){h1{font-size:1.9rem}}
+.card{background:#191d24;border:1px solid #2a2f3a;border-radius:14px;padding:20px;margin:20px 0}
+.cta{display:block;text-align:center;background:#f5c518;color:#111;font-weight:700;padding:18px;border-radius:12px;text-decoration:none;font-size:1.15rem}
+.small{font-size:1rem;color:#a8adb8} input{width:100%;padding:12px;font-size:1.05rem;border-radius:10px;border:1px solid #2a2f3a;background:#0f1115;color:#f2f3f5;box-sizing:border-box}
+label{display:block;margin:14px 0 6px} .out{font-size:1.4rem;font-weight:700}
+</style></head><body><main>
+<p class="small">Product guide · Offline hook generator</p>
+<h1>Your first 3 seconds are the whole ad.</h1>
+<p>Stop guessing your opening line. <strong>HookMatrix Studio turns one product into a 12-angle matrix of scroll-stopping hooks, creative briefs, and CTAs</strong> — so you can test angles fast instead of staring at a blank page. Fully offline, zero monthly fees.</p>
+
+<div class="card">
+<h2>Run your own testing math</h2>
+<label for="angles">Hook angles you test per product</label><input id="angles" type="number" min="0" value="12">
+<label for="minutes">Minutes you spend writing one hook by hand</label><input id="minutes" type="number" min="0" value="10">
+<p class="out" id="out"></p>
+<p class="small">SAMPLE DATA: your inputs only — the defaults are sample numbers, not a promised result. No tool can guarantee views, clicks, or sales; results depend on your creative, offer, and market.</p>
+</div>
+
+<h2>What's inside</h2>
+<ul>
+<li>HookMatrix Studio app (downloadable ZIP, v1.0) — offline, full source</li>
+<li>12 hook angles with creative briefs and CTAs per product</li>
+<li>Hook scoring: clarity, curiosity, specificity, proof, and CTA strength</li>
+<li>One-click CSV/JSON export for your ad manager or spreadsheet</li>
+<li>One-time payment — no subscription, no monthly fees</li>
+</ul>
+<p>How it works: download the ZIP, unzip it, and open index in your browser (works offline). Enter your product, audience, pain point, and offer. Review the scored 12-angle matrix and export the winners. Built for creators, indie hackers, UGC makers, and performance marketers who need fresh hooks without another SaaS subscription.</p>
+
+<h2>Honest format note</h2>
+<p>This is an <strong>offline downloadable tool with SAMPLE DATA shown in the screenshots</strong> — replace the sample inputs with your own product. It gives you structured angles to test; it does not guarantee views, clicks, or sales.</p>
+<p><strong>$19+</strong> one-time (pay what you want, suggested $29), yours to keep, no subscription — with a 30-day money-back guarantee: if it isn't useful for you, request a refund within 30 days.</p>
+<p><a class="cta" href="https://ajirich.gumroad.com/l/hookmatrix-studio?utm_source=hub&amp;utm_medium=salespage&amp;utm_campaign=microsite_hookmatrix-studio" data-cta="store" data-cta-page="hookmatrix-studio" data-cta-placement="microsite_cta" data-cta-campaign="microsite_hookmatrix-studio" data-cta-source="hub" data-cta-product="hookmatrix-studio">Get HookMatrix Studio ($19+)</a></p>
+<p class="small">Disclosure: this is our own product, sold and delivered through Gumroad. No income promises and no fake proof on this page.</p>
+</main>
+<script>
+const a=document.getElementById('angles'),m=document.getElementById('minutes'),o=document.getElementById('out');
+function calc(){const n=parseFloat(a.value)||0,min=parseFloat(m.value)||0;
+o.textContent='Writing '+n+' hooks by hand at '+min+' min each = '+(n*min)+' minutes of blank-page time per product';}
+[a,m].forEach(x=>x.addEventListener('input',calc));calc();
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1b51fdd943a0425da46761a4848832c4"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+(function(){window.__CTA_BEACON_URL="https://cta-beacon.ajirich07.workers.dev/cta";
+document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[data-cta]'):null;if(!a)return;
+var ev={event:'store_cta_click',page:a.getAttribute('data-cta-page'),placement:a.getAttribute('data-cta-placement'),
+campaign:a.getAttribute('data-cta-campaign'),source:a.getAttribute('data-cta-source'),product:a.getAttribute('data-cta-product'),
+ts:new Date().toISOString()};
+if(navigator.sendBeacon&&window.__CTA_BEACON_URL){try{navigator.sendBeacon(window.__CTA_BEACON_URL,JSON.stringify(ev));}catch(err){}}
+},true);})();
+</script></body></html>
