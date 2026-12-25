@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Product Seller Tracker for Gumroad &amp; Etsy: Sales, Fees, Net Profit &amp; Scale/Kill Scorecard ($14.99)</title>
+<meta name="description" content="Manual-entry Sheets/Excel tracker for Gumroad and Etsy sellers: sales, fees, and net-profit tracking, 36 formulas, scale/kill scorecard, and CSV databases. Not an app or live sync. $14.99 one-time, 30-day money-back guarantee.">
+<link rel="canonical" href="https://ajirich.github.io/awesome-2026-ai-automation-and-creator-vault/tools/digital-product-seller-dashboard.html">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0f1115;color:#f2f3f5;line-height:1.7;font-size:18px}
+main{max-width:760px;margin:0 auto;padding:32px 20px 56px}
+h1{font-size:2.1rem;line-height:1.2} h2{font-size:1.35rem;margin-top:2em}
+@media(max-width:600px){h1{font-size:1.9rem}}
+.card{background:#191d24;border:1px solid #2a2f3a;border-radius:14px;padding:20px;margin:20px 0}
+.cta{display:block;text-align:center;background:#f5c518;color:#111;font-weight:700;padding:18px;border-radius:12px;text-decoration:none;font-size:1.15rem}
+.small{font-size:1rem;color:#a8adb8} input{width:100%;padding:12px;font-size:1.05rem;border-radius:10px;border:1px solid #2a2f3a;background:#0f1115;color:#f2f3f5;box-sizing:border-box}
+label{display:block;margin:14px 0 6px} .out{font-size:1.4rem;font-weight:700}
+</style></head><body><main>
+<p class="small">Product guide · Manual-entry tracker, Gumroad &amp; Etsy</p>
+<h1>Know your real profit, per product.</h1>
+<p>The <strong>Digital Product Seller Tracker for Gumroad &amp; Etsy</strong> is a manual-entry tracker that turns your Gumroad and Etsy numbers into clear scale-or-kill decisions — <strong>$14.99</strong> one-time, no subscription.</p>
+
+<div class="card">
+<h2>Try the net-profit math on sample numbers</h2>
+<label for="gross">Sample gross sales for one product last month (USD)</label><input id="gross" type="number" min="0" value="200">
+<label for="fees">Sample fees and refunds for that product (USD)</label><input id="fees" type="number" min="0" value="35">
+<p class="out" id="out"></p>
+<p class="small">SAMPLE DATA: your inputs only — the defaults are sample numbers, not earnings and not a promised result. Any dollar amounts in preview images are example data, not earnings.</p>
+</div>
+
+<h2>What's inside</h2>
+<ul>
+<li>Sales, fees, and net-profit tracking</li>
+<li><strong>36 formulas</strong> (margins, fees, conversion, profit per product)</li>
+<li>Scale/kill scorecard for each product</li>
+<li>CSV databases you can import into Sheets/Excel/Notion</li>
+</ul>
+<p>Instant digital download (ZIP), also in your Gumroad library. You will need Google Sheets or Excel, and your own sales numbers. After purchase: download the ZIP, open the tracker, enter last month's sales and fees, and read the scale/kill scorecard before creating anything new.</p>
+
+<h2>Honest format note</h2>
+<p>This is a spreadsheet tracker with formulas and CSV databases. It is <strong>not an automated app</strong> and it does not sync with your Gumroad/Etsy accounts — you enter or import your numbers. It shows where profit leaks; the decisions are still yours, and it is not accounting or tax advice. Solo License: use in your own business and client work; no right to sell, share, or redistribute the files. Not for you if you want automatic sync or guaranteed profit.</p>
+<p><strong>$14.99</strong> one-time — with a 30-day money-back guarantee: email within 30 days of purchase. Support replies within 2 business days.</p>
+
+<p><a class="cta" href="https://ajirich.gumroad.com/l/digital-product-seller-dashboard?utm_source=hub&amp;utm_medium=salespage&amp;utm_campaign=microsite_digital-product-seller-dashboard" data-cta="store" data-cta-page="digital-product-seller-dashboard" data-cta-placement="microsite_cta" data-cta-campaign="microsite_digital-product-seller-dashboard" data-cta-source="hub" data-cta-product="digital-product-seller-dashboard">Get the Seller Tracker ($14.99)</a></p>
+<p class="small">Disclosure: this is our own product, sold and delivered through Gumroad. No income promises and no fake proof on this page.</p>
+</main>
+<script>
+const g=document.getElementById('gross'),f=document.getElementById('fees'),o=document.getElementById('out');
+function calc(){const gross=parseFloat(g.value)||0,fees=parseFloat(f.value)||0,net=gross-fees;
+o.textContent=gross>0?('Sample net: $'+net.toFixed(2)+' on $'+gross.toFixed(2)+' gross — the tracker runs this per product, with the scale/kill scorecard beside it'):'Enter one product\u2019s sample gross and fees to see the net';}
+[g,f].forEach(x=>x.addEventListener('input',calc));calc();
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1b51fdd943a0425da46761a4848832c4"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+(function(){window.__CTA_BEACON_URL="https://cta-beacon.ajirich07.workers.dev/cta";
+document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[data-cta]'):null;if(!a)return;
+var ev={event:'store_cta_click',page:a.getAttribute('data-cta-page'),placement:a.getAttribute('data-cta-placement'),
+campaign:a.getAttribute('data-cta-campaign'),source:a.getAttribute('data-cta-source'),product:a.getAttribute('data-cta-product'),
+ts:new Date().toISOString()};
+if(navigator.sendBeacon&&window.__CTA_BEACON_URL){try{navigator.sendBeacon(window.__CTA_BEACON_URL,JSON.stringify(ev));}catch(err){}}
+},true);})();
+</script></body></html>
